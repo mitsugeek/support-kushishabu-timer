@@ -11,4 +11,4 @@
 📩 mitsugeek@gmail.com
 
 ## プライバシーポリシー
-https://support-kushishabu-timer.github.io/privacy.html
+**[https://support-kushishabu-timer.github.io/privacy.html](https://mitsugeek.github.io/support-kushishabu-timer/privacy.html)**
